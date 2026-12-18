@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://famousmonsterr.github.io/totsvoice-site/sitemap.xml
