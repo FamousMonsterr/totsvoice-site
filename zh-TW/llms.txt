@@ -1,0 +1,132 @@
+# TotsVoice - Tales of the Shire 配音與翻譯
+
+> 免費粉絲模組：為 Tales of the Shire 的每個角色配上聲音，並新增語言。收聽您所用語言的試聽，贊助配音募資。
+
+Tales of the Shire 完全沒有配音對白。TotsVoice 為每個角色配上聲音，並新增遊戲原本沒有的語言。
+
+- 0 句遊戲內的配音台詞
+- 11,261 句台詞，每種語言都一樣
+- 25 個聲音：主角兩個版本、17位村民和路人
+- 首個版本正在準備中，會免費推出。
+- 錄音裡的聲音全部由神經網路生成。
+- TotsVoice 是非官方粉絲模組，與遊戲的開發者或發行商無關。Tales of the Shire 和相關名稱歸各自權利人所有。模組不含遊戲檔案。所有聲音均由神經網路根據角色的文字描述生成。
+
+## 目前的進度
+
+- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): 文字: 專案翻譯; 配音: 已配音; 試聽: 已有試聽; 募資: 完成
+- [English](https://famousmonsterr.github.io/totsvoice-site/en/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽
+- [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽
+- [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽
+- [Español](https://famousmonsterr.github.io/totsvoice-site/es/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽
+- [Español (Latinoamérica)](https://famousmonsterr.github.io/totsvoice-site/es-LA/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽
+- [Italiano](https://famousmonsterr.github.io/totsvoice-site/it/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽
+- [Português (Brasil)](https://famousmonsterr.github.io/totsvoice-site/pt-BR/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽
+- [Polski](https://famousmonsterr.github.io/totsvoice-site/pl/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽
+- [Türkçe](https://famousmonsterr.github.io/totsvoice-site/tr/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽
+- [日本語](https://famousmonsterr.github.io/totsvoice-site/ja/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽
+- [한국어](https://famousmonsterr.github.io/totsvoice-site/ko/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽
+- [简体中文](https://famousmonsterr.github.io/totsvoice-site/zh-CN/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽
+- [繁體中文](https://famousmonsterr.github.io/totsvoice-site/zh-TW/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽
+
+## 為一種語言配音需要10,000盧布
+
+這筆錢涵蓋全部工作：約11,000句台詞、逐條檢查錄音、讓每句台詞貼合時長，最後打包成品。您可以從任何國家、用任意金額贊助：Boosty 接受美元和歐元信用卡。
+
+- [Boosty 募資頁面](https://boosty.to/totsvoice)
+
+## 從描述到遊戲內台詞的五個步驟
+
+### 根據描述生成聲音
+
+每個角色都有一份文字描述：年齡、音色、說話方式。神經網路據此生成聲音，這個聲音在所有語言裡都屬於這個角色。
+
+### 台詞分批錄製
+
+每種語言約有11,000句台詞。分批錄完之後，再按停頓切成單獨的檔案。
+
+### 每條錄音都檢查
+
+錄音會轉回文字，和腳本逐句比對，不一致的地方重新錄製。部分錄音由作者親自試聽。
+
+### 台詞依照長度調整
+
+台詞必須在畫面結束前說完。太長的錄音會改短，或者唸得稍快一點。
+
+### 打包並安裝
+
+安裝程式會自動找到遊戲資料夾，新增您選擇的語言：文字和配音分開安裝。模組不含任何遊戲檔案。
+
+## 常見問題
+
+### 模組收費嗎？
+
+不收費，模組是免費的。募資只用在錄製新的語言。
+
+### 我的語言什麼時候好？
+
+目標金額募滿並完成錄製之後。俄語已經完成。其餘語言每天發布兩條試聽，錄製完成的語言會隨募資達標陸續推出。
+
+### 這是官方配音嗎？
+
+不是。TotsVoice 由一個人和 AI 代理人共同製作，與遊戲的開發者或發行商無關。
+
+### 有用到演員的聲音嗎？
+
+沒有。所有聲音都是神經網路根據角色的文字描述生成的。
+
+### 需要遊戲本體嗎？
+
+需要，您要有自己的 Windows 版遊戲。模組不包含遊戲檔案，也不散布它們。
+
+### 不出錢也能幫忙嗎？
+
+可以。請把這個專案告訴正在等待自己語言的人，如果您的語言裡有哪裡聽起來不對，也請在試聽的留言區告訴我們。
+
+## 模組是這樣做出來的
+
+從2026年12月2日寫起：哪裡壞了、模型說錯了什麼、又是怎麼修好的。
+
+- [Hello. I've voiced the Shire, and I'm taking on the rest of the languages](https://boosty.to/totsvoice/posts/6e85158d-9902-48f7-ab67-4265ac7d417e) (2026-12-18)
+- [Half a megabyte of beeps instead of voices](https://boosty.to/totsvoice/posts/2e7845ca-83fc-4572-a5d4-31da45a811d2) (2026-12-18)
+- [Someone else's numbers inside the game's file](https://boosty.to/totsvoice/posts/347842c7-3e80-494d-a262-5a3b510ac8d8) (2026-12-18)
+- [Pavel and Irina, the project's first voices](https://boosty.to/totsvoice/posts/70666333-e600-41da-b1b9-9c3e5342f5ac) (2026-12-18)
+- [A voice from a description](https://boosty.to/totsvoice/posts/34961e21-035a-40d2-ab8a-f42980b76423) (2026-12-18)
+- [Ahem! Four and a Half Seconds Long](https://boosty.to/totsvoice/posts/a93b6a9a-f568-4606-be98-4d824d9ab60b) (2026-12-18)
+- [Nine Characters for Six Dollars](https://boosty.to/totsvoice/posts/a2b028dc-f8be-4881-89d0-ef883bfb46af) (2026-12-18)
+- [I Listened and Rejected](https://boosty.to/totsvoice/posts/d0344d46-cac5-4018-8144-bf97dba08cfd) (2026-12-18)
+- [An "I Don't Know" That Lasted 31.9 Seconds](https://boosty.to/totsvoice/posts/ab9ef9bd-674c-410e-8342-741981723bfb) (2026-12-18)
+- ["Ты готов" or "ты готова": one letter runs the whole game](https://boosty.to/totsvoice/posts/424a7a23-2c87-4394-b47f-16385bec69cc) (2026-12-18)
+- [613 rejected recordings turned out to be good](https://boosty.to/totsvoice/posts/b6c00c02-6cbe-445e-ab62-c0019770ab84) (2026-12-19)
+
+## 把這個專案告訴別人
+
+分享的幫助不亞於捐款。把頁面傳給朋友，貼到聊天或社群平台。
+
+## 關注日記
+
+講述配音是怎麼做出來的文章：哪些行得通，哪些不行。Boosty 上的訂閱是免費的。
+
+- [日記 RSS 訂閱源 · 俄語](feed/ru.xml)
+- [日記 RSS 訂閱源 · 英語](feed/en.xml)
+- [在 Boosty 訂閱](https://boosty.to/totsvoice)
+- [在 YouTube 訂閱](https://www.youtube.com/@totsvoice)
+
+## 語言
+
+- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/)
+- [English](https://famousmonsterr.github.io/totsvoice-site/en/)
+- [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/)
+- [Français](https://famousmonsterr.github.io/totsvoice-site/fr/)
+- [Español](https://famousmonsterr.github.io/totsvoice-site/es/)
+- [Español (Latinoamérica)](https://famousmonsterr.github.io/totsvoice-site/es-LA/)
+- [Italiano](https://famousmonsterr.github.io/totsvoice-site/it/)
+- [Português (Brasil)](https://famousmonsterr.github.io/totsvoice-site/pt-BR/)
+- [Polski](https://famousmonsterr.github.io/totsvoice-site/pl/)
+- [Türkçe](https://famousmonsterr.github.io/totsvoice-site/tr/)
+- [日本語](https://famousmonsterr.github.io/totsvoice-site/ja/)
+- [한국어](https://famousmonsterr.github.io/totsvoice-site/ko/)
+- [简体中文](https://famousmonsterr.github.io/totsvoice-site/zh-CN/)
+- [繁體中文](https://famousmonsterr.github.io/totsvoice-site/zh-TW/)
+- [https://famousmonsterr.github.io/](https://famousmonsterr.github.io/)
+
+This file follows the llms.txt proposal (https://llmstxt.org).

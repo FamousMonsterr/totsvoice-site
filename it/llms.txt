@@ -1,0 +1,132 @@
+# TotsVoice - voci e traduzione per Tales of the Shire
+
+> Una mod di fan gratuita: una voce per ogni personaggio e nuove lingue per Tales of the Shire. Ascolta una demo nella tua lingua e sostieni il suo doppiaggio.
+
+Tales of the Shire non ha nessun dialogo con voce. TotsVoice dà una voce a ogni personaggio e aggiunge lingue che il gioco non ha.
+
+- 0 battute doppiate nel gioco
+- 11.261 battute in ogni lingua
+- 25 voci: l'eroe in due versioni, 17 abitanti e passanti
+- La prima versione della mod è in preparazione. Sarà gratuita.
+- Tutte le voci nelle registrazioni sono create da reti neurali.
+- TotsVoice è una mod di fan non ufficiale, senza legami con chi ha creato o pubblica il gioco. Tales of the Shire e i nomi collegati appartengono ai rispettivi proprietari. La mod non contiene file del gioco. Tutte le voci sono create da reti neurali a partire da descrizioni scritte dei personaggi.
+
+## Dove siamo
+
+- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): Testo: traduzione del progetto; Voce: doppiato; Demo: demo disponibile; Raccolta: fatto
+- [English](https://famousmonsterr.github.io/totsvoice-site/en/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+- [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+- [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+- [Español](https://famousmonsterr.github.io/totsvoice-site/es/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+- [Español (Latinoamérica)](https://famousmonsterr.github.io/totsvoice-site/es-LA/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+- [Italiano](https://famousmonsterr.github.io/totsvoice-site/it/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+- [Português (Brasil)](https://famousmonsterr.github.io/totsvoice-site/pt-BR/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+- [Polski](https://famousmonsterr.github.io/totsvoice-site/pl/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+- [Türkçe](https://famousmonsterr.github.io/totsvoice-site/tr/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+- [日本語](https://famousmonsterr.github.io/totsvoice-site/ja/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+- [한국어](https://famousmonsterr.github.io/totsvoice-site/ko/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+- [简体中文](https://famousmonsterr.github.io/totsvoice-site/zh-CN/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+- [繁體中文](https://famousmonsterr.github.io/totsvoice-site/zh-TW/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+
+## Il doppiaggio di una lingua costa 10.000 rubli
+
+La cifra copre tutto il lavoro: circa undicimila battute, un controllo su ogni registrazione, l'adattamento di ogni battuta ai suoi tempi e la costruzione del pacchetto. Puoi sostenere da qualsiasi paese e con qualsiasi importo: Boosty accetta carte in dollari ed euro.
+
+- [Pagina della raccolta su Boosty](https://boosty.to/totsvoice)
+
+## Cinque passi dalla descrizione alla battuta nel gioco
+
+### Una voce nasce da una descrizione
+
+Per ogni personaggio c'è una descrizione scritta: età, timbro, modo di parlare. Una rete neurale costruisce la voce da questa descrizione, e quella voce resta al personaggio in ogni lingua.
+
+### Le battute si registrano a lotti
+
+Ogni lingua conta circa undicimila battute. Si registrano a porzioni e poi si tagliano in file separate sulle pause.
+
+### Ogni registrazione si controlla
+
+La registrazione viene riconvertita in testo e confrontata con lo script. Quello che non corrisponde viene registrato di nuovo. L'autore ne ascolta alcune di persona.
+
+### La battuta si adatta alla sua durata
+
+Una battuta deve finire prima della fine della sua inquadratura. Le registrazioni troppo lunghe si scrivono più corte o si dicono un po' più in fretta.
+
+### Il pacchetto si costruisce e si installa
+
+L'installer trova da solo la cartella del gioco e le aggiunge le lingue che scegli: testo e voce separatamente. La mod non contiene file del gioco.
+
+## Domande frequenti
+
+### La mod si paga?
+
+No. La mod è gratuita. I soldi si raccolgono solo per registrare nuove lingue.
+
+### Quando sarà pronta la mia lingua?
+
+Appena l'obiettivo è raggiunto e la lingua è registrata. Il russo è completo. Le altre vanno avanti a due demo al giorno, e quelle finite escono man mano che arrivano i fondi.
+
+### È il doppiaggio ufficiale?
+
+No. TotsVoice è fatto da una persona insieme a un agente AI e non c'entra nulla con chi ha creato il gioco o lo pubblica.
+
+### Si usano voci di attori?
+
+No. Ogni voce è creata da reti neurali a partire da descrizioni scritte dei personaggi.
+
+### Mi serve il gioco?
+
+Sì, la tua copia del gioco su Windows. La mod non contiene file del gioco e non li diffonde.
+
+### Posso aiutare senza soldi?
+
+Sì. Parla con chi aspetta la sua lingua e lascia un commento alla demo se nella tua qualcosa non suona bene.
+
+## Come è nata la mod
+
+Dal 2 dicembre 2026: cosa si è rotto, cosa dicevano di sbagliato i modelli e come si è sistemato.
+
+- [Hello. I've voiced the Shire, and I'm taking on the rest of the languages](https://boosty.to/totsvoice/posts/6e85158d-9902-48f7-ab67-4265ac7d417e) (2026-12-18)
+- [Half a megabyte of beeps instead of voices](https://boosty.to/totsvoice/posts/2e7845ca-83fc-4572-a5d4-31da45a811d2) (2026-12-18)
+- [Someone else's numbers inside the game's file](https://boosty.to/totsvoice/posts/347842c7-3e80-494d-a262-5a3b510ac8d8) (2026-12-18)
+- [Pavel and Irina, the project's first voices](https://boosty.to/totsvoice/posts/70666333-e600-41da-b1b9-9c3e5342f5ac) (2026-12-18)
+- [A voice from a description](https://boosty.to/totsvoice/posts/34961e21-035a-40d2-ab8a-f42980b76423) (2026-12-18)
+- [Ahem! Four and a Half Seconds Long](https://boosty.to/totsvoice/posts/a93b6a9a-f568-4606-be98-4d824d9ab60b) (2026-12-18)
+- [Nine Characters for Six Dollars](https://boosty.to/totsvoice/posts/a2b028dc-f8be-4881-89d0-ef883bfb46af) (2026-12-18)
+- [I Listened and Rejected](https://boosty.to/totsvoice/posts/d0344d46-cac5-4018-8144-bf97dba08cfd) (2026-12-18)
+- [An "I Don't Know" That Lasted 31.9 Seconds](https://boosty.to/totsvoice/posts/ab9ef9bd-674c-410e-8342-741981723bfb) (2026-12-18)
+- ["Ты готов" or "ты готова": one letter runs the whole game](https://boosty.to/totsvoice/posts/424a7a23-2c87-4394-b47f-16385bec69cc) (2026-12-18)
+- [613 rejected recordings turned out to be good](https://boosty.to/totsvoice/posts/b6c00c02-6cbe-445e-ab62-c0019770ab84) (2026-12-19)
+
+## Parla del progetto
+
+Condividere aiuta quanto una donazione. Manda la pagina a un amico o pubblicala in una chat o sui social.
+
+## Segui il diario
+
+Post su come nasce il doppiaggio: cosa riesce e cosa no. L'abbonamento su Boosty è gratuito.
+
+- [Feed RSS del diario · in russo](feed/ru.xml)
+- [Feed RSS del diario · in inglese](feed/en.xml)
+- [Iscriviti su Boosty](https://boosty.to/totsvoice)
+- [Iscriviti su YouTube](https://www.youtube.com/@totsvoice)
+
+## Lingue
+
+- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/)
+- [English](https://famousmonsterr.github.io/totsvoice-site/en/)
+- [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/)
+- [Français](https://famousmonsterr.github.io/totsvoice-site/fr/)
+- [Español](https://famousmonsterr.github.io/totsvoice-site/es/)
+- [Español (Latinoamérica)](https://famousmonsterr.github.io/totsvoice-site/es-LA/)
+- [Italiano](https://famousmonsterr.github.io/totsvoice-site/it/)
+- [Português (Brasil)](https://famousmonsterr.github.io/totsvoice-site/pt-BR/)
+- [Polski](https://famousmonsterr.github.io/totsvoice-site/pl/)
+- [Türkçe](https://famousmonsterr.github.io/totsvoice-site/tr/)
+- [日本語](https://famousmonsterr.github.io/totsvoice-site/ja/)
+- [한국어](https://famousmonsterr.github.io/totsvoice-site/ko/)
+- [简体中文](https://famousmonsterr.github.io/totsvoice-site/zh-CN/)
+- [繁體中文](https://famousmonsterr.github.io/totsvoice-site/zh-TW/)
+- [https://famousmonsterr.github.io/](https://famousmonsterr.github.io/)
+
+This file follows the llms.txt proposal (https://llmstxt.org).

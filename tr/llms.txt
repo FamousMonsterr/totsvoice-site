@@ -1,0 +1,132 @@
+# TotsVoice - Tales of the Shire için seslendirme ve çeviri
+
+> Ücretsiz bir hayran modu: Tales of the Shire'daki her karaktere ses ve oyuna yeni diller. Dilinizdeki demoyu dinleyin, seslendirmeye destek olun.
+
+Tales of the Shire'da sesli tek bir diyalog bile yok. TotsVoice her karaktere bir ses veriyor ve oyunda bulunmayan dilleri ekliyor.
+
+- 0 oyun içi seslendirilmiş replik
+- 11.261 her dildeki replik
+- 25 ses: iki varyantta kahraman, 17 kasabalı ve geçip gidenler
+- İlk sürüm hazırlanıyor. Ücretsiz olacak.
+- Kayıtlardaki tüm sesler yapay sinir ağlarıyla üretiliyor.
+- TotsVoice, oyunun yapımcılarıyla ve yayıncısıyla bağı olmayan resmi olmayan bir hayran modudur. Tales of the Shire ve ilgili adlar ilgili hak sahiplerine aittir. Mod oyunun dosyalarını içermiyor. Tüm sesler, karakterlerin yazılı tanımlarından yapay sinir ağlarıyla üretiliyor.
+
+## İşlerin durumu
+
+- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): Metin: proje çevirisi; Seslendirme: seslendirildi; Demolar: demo var; Bağış: tamamlandı
+- [English](https://famousmonsterr.github.io/totsvoice-site/en/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+- [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+- [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+- [Español](https://famousmonsterr.github.io/totsvoice-site/es/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+- [Español (Latinoamérica)](https://famousmonsterr.github.io/totsvoice-site/es-LA/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+- [Italiano](https://famousmonsterr.github.io/totsvoice-site/it/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+- [Português (Brasil)](https://famousmonsterr.github.io/totsvoice-site/pt-BR/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+- [Polski](https://famousmonsterr.github.io/totsvoice-site/pl/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+- [Türkçe](https://famousmonsterr.github.io/totsvoice-site/tr/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+- [日本語](https://famousmonsterr.github.io/totsvoice-site/ja/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+- [한국어](https://famousmonsterr.github.io/totsvoice-site/ko/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+- [简体中文](https://famousmonsterr.github.io/totsvoice-site/zh-CN/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+- [繁體中文](https://famousmonsterr.github.io/totsvoice-site/zh-TW/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+
+## Bir dilin seslendirilmesi 10.000 ruble tutuyor
+
+Bu tutar işin tamamını kapsıyor: yaklaşık on bir bin replik, her kaydın denetimi, her repliğin süresine oturtulması ve paketin derlenmesi. Hangi ülkeden, hangi tutarla isterseniz destek olabilirsiniz: Boosty, dolar ve euro cinsinden kartları kabul ediyor.
+
+- [Boosty'deki bağış sayfası](https://boosty.to/totsvoice)
+
+## Bir tanımdan oyundaki repliğe beş adım
+
+### Ses bir tanımdan üretiliyor
+
+Her karakterin yazılı bir tanımı var: yaş, tını, konuşma tarzı. Bir yapay sinir ağı bundan bir ses üretiyor ve bu ses her dilde karakterle kalıyor.
+
+### Replikler gruplar halinde kaydediliyor
+
+Her dilde yaklaşık on bir bin replik var. Bunlar bölüm bölüm kaydediliyor, sonra sessizliklere göre kesilip ayrı dosyalara ayrılıyor.
+
+### Her kayıt denetleniyor
+
+Kayıt yazıya çevrilip senaryoyla karşılaştırılıyor. Uymayan kısımlar yeniden kaydediliyor. Bazı kayıtları yazar bizzat dinliyor.
+
+### Replik süresine oturtuluyor
+
+Replik, kare bitmeden sona ermeli. Çok uzun kayıtlar daha kısa yazılıyor ya da biraz hızlı söyleniyor.
+
+### Paket derleniyor ve kuruluyor
+
+Yükleyici oyun klasörünü kendisi buluyor ve seçtiğiniz dilleri ekliyor: metin ve ses ayrı ayrı. Mod oyunun dosyalarını içermiyor.
+
+## Sık sorulan sorular
+
+### Mod ücretli mi?
+
+Hayır. Mod ücretsiz. Para yalnızca yeni dilleri kaydetmek için toplanıyor.
+
+### Dilim ne zaman hazır olacak?
+
+Hedefi tamamlandığında ve dil kaydedildiğinde. Rusça tamamen hazır. Diğerleri günde iki demo ile ilerliyor, tamamlananlar bağışlar toplandıkça çıkıyor.
+
+### Bu resmi seslendirme mi?
+
+Hayır. TotsVoice'u tek bir kişi, bir yapay zekâ asistanıyla birlikte yapıyor ve oyunun yapımcılarıyla ya da yayıncısıyla bir bağı yok.
+
+### Oyuncu sesleri kullanılıyor mu?
+
+Hayır. Her ses, karakterlerin yazılı tanımlarından yapay sinir ağlarıyla üretiliyor.
+
+### Oyun gerekiyor mu?
+
+Evet, Windows'ta kendi oyun kopyanız. Mod oyunun dosyalarını içermiyor ve onları dağıtmıyor.
+
+### Para ödemeden destek olabilir miyim?
+
+Evet. Kendi dilini bekleyenlere projeden söz edin. Ayrıca dilinizde bir şey yanlış duyuluyorsa demoya yorum bırakın.
+
+## Mod nasıl yapıldı
+
+2 Aralık 2026'dan itibaren: ne bozuldu, modeller neyi yanlış yaptı, nasıl düzeltildi.
+
+- [Hello. I've voiced the Shire, and I'm taking on the rest of the languages](https://boosty.to/totsvoice/posts/6e85158d-9902-48f7-ab67-4265ac7d417e) (2026-12-18)
+- [Half a megabyte of beeps instead of voices](https://boosty.to/totsvoice/posts/2e7845ca-83fc-4572-a5d4-31da45a811d2) (2026-12-18)
+- [Someone else's numbers inside the game's file](https://boosty.to/totsvoice/posts/347842c7-3e80-494d-a262-5a3b510ac8d8) (2026-12-18)
+- [Pavel and Irina, the project's first voices](https://boosty.to/totsvoice/posts/70666333-e600-41da-b1b9-9c3e5342f5ac) (2026-12-18)
+- [A voice from a description](https://boosty.to/totsvoice/posts/34961e21-035a-40d2-ab8a-f42980b76423) (2026-12-18)
+- [Ahem! Four and a Half Seconds Long](https://boosty.to/totsvoice/posts/a93b6a9a-f568-4606-be98-4d824d9ab60b) (2026-12-18)
+- [Nine Characters for Six Dollars](https://boosty.to/totsvoice/posts/a2b028dc-f8be-4881-89d0-ef883bfb46af) (2026-12-18)
+- [I Listened and Rejected](https://boosty.to/totsvoice/posts/d0344d46-cac5-4018-8144-bf97dba08cfd) (2026-12-18)
+- [An "I Don't Know" That Lasted 31.9 Seconds](https://boosty.to/totsvoice/posts/ab9ef9bd-674c-410e-8342-741981723bfb) (2026-12-18)
+- ["Ты готов" or "ты готова": one letter runs the whole game](https://boosty.to/totsvoice/posts/424a7a23-2c87-4394-b47f-16385bec69cc) (2026-12-18)
+- [613 rejected recordings turned out to be good](https://boosty.to/totsvoice/posts/b6c00c02-6cbe-445e-ab62-c0019770ab84) (2026-12-19)
+
+## Projeyi anlatın
+
+Paylaşmak bağış kadar yardımcı olur. Sayfayı bir arkadaşa gönderin, bir sohbette ya da sosyal medyada paylaşın.
+
+## Günlüğü izleyin
+
+Seslendirmenin nasıl yapıldığına dair yazılar: ne oluyor, ne olmuyor. Boosty'deki abonelik ücretsiz.
+
+- [Günlük RSS akışı · Rusça](feed/ru.xml)
+- [Günlük RSS akışı · İngilizce](feed/en.xml)
+- [Boosty'de abone ol](https://boosty.to/totsvoice)
+- [YouTube'da abone ol](https://www.youtube.com/@totsvoice)
+
+## Diller
+
+- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/)
+- [English](https://famousmonsterr.github.io/totsvoice-site/en/)
+- [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/)
+- [Français](https://famousmonsterr.github.io/totsvoice-site/fr/)
+- [Español](https://famousmonsterr.github.io/totsvoice-site/es/)
+- [Español (Latinoamérica)](https://famousmonsterr.github.io/totsvoice-site/es-LA/)
+- [Italiano](https://famousmonsterr.github.io/totsvoice-site/it/)
+- [Português (Brasil)](https://famousmonsterr.github.io/totsvoice-site/pt-BR/)
+- [Polski](https://famousmonsterr.github.io/totsvoice-site/pl/)
+- [Türkçe](https://famousmonsterr.github.io/totsvoice-site/tr/)
+- [日本語](https://famousmonsterr.github.io/totsvoice-site/ja/)
+- [한국어](https://famousmonsterr.github.io/totsvoice-site/ko/)
+- [简体中文](https://famousmonsterr.github.io/totsvoice-site/zh-CN/)
+- [繁體中文](https://famousmonsterr.github.io/totsvoice-site/zh-TW/)
+- [https://famousmonsterr.github.io/](https://famousmonsterr.github.io/)
+
+This file follows the llms.txt proposal (https://llmstxt.org).
