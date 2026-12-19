@@ -878,6 +878,77 @@ td .bar {
   text-decoration: underline;
 }
 
+/* --- короткие ролики канала (Shorts): вертикальные карточки, открываются на YouTube --- */
+
+.shorts-title {
+  margin: var(--space-6) 0 var(--space-4);
+  font-family: var(--font-ui);
+  font-size: var(--text-small);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--moss);
+}
+
+.shorts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.short {
+  flex: 0 0 176px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  color: inherit;
+  text-decoration: none;
+}
+
+.short-frame {
+  position: relative;
+  display: block;
+  aspect-ratio: 9 / 16;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--moss-deep);
+}
+
+.short-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.short-frame .video-play-mark {
+  width: 48px;
+  height: 48px;
+  margin: -24px 0 0 -24px;
+}
+
+.short-frame .video-play-mark svg {
+  width: 20px;
+  height: 20px;
+}
+
+.short:hover .video-play-mark,
+.short:focus-visible .video-play-mark {
+  transform: scale(1.08);
+  background: #fffdf6;
+}
+
+.short-title {
+  font-family: var(--font-ui);
+  font-size: var(--text-small);
+  line-height: 1.35;
+}
+
+.short:hover .short-title {
+  text-decoration: underline;
+}
+
 /* --- дневник --- */
 
 .diary {
