@@ -396,6 +396,12 @@ p + p {
   margin-top: var(--space-6);
 }
 
+/* первый ряд - слушать демо, второй - помочь деньгами или рассказать */
+.opening .actions .actions-break {
+  flex-basis: 100%;
+  height: 0;
+}
+
 .opening .hero-art {
   position: relative;
   border-radius: 50% 50% var(--radius) var(--radius) / 42% 42% var(--radius) var(--radius);
@@ -777,7 +783,8 @@ td .bar {
 
 .videos {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+  /* минимум не шире самого контейнера, иначе на телефоне карточка вылезает за экран */
+  grid-template-columns: repeat(auto-fill, minmax(min(420px, 100%), 1fr));
   gap: var(--space-5);
 }
 
@@ -941,6 +948,170 @@ td .bar {
   background-image: radial-gradient(circle at 50% 62%, var(--gold) 0 5%, transparent 5.5%), radial-gradient(circle at 50% 62%, var(--leaf) 0 23%, transparent 23.5%), radial-gradient(circle at 50% 62%, var(--moss) 0 34%, transparent 34.5%);
 }
 
+/* --- поделиться и подписаться --- */
+
+.share {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-7);
+  margin-top: var(--space-6);
+  padding: var(--space-6);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper-card);
+}
+
+.share-col {
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+  min-width: 0;
+}
+
+.share-col + .share-col {
+  border-left: 1px solid var(--line);
+  padding-left: var(--space-6);
+}
+
+.share h3 {
+  font-size: 24px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--paper);
+  color: var(--moss-deep);
+  font-family: var(--font-ui);
+  font-size: var(--text-small);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 120ms ease-out, background-color 120ms ease-out, border-color 120ms ease-out;
+}
+
+.chip:hover {
+  border-color: var(--moss);
+  background: var(--paper-deep);
+  color: var(--moss-deep);
+  transform: translateY(-1px);
+}
+
+/* собственный display у чипа сильнее браузерного [hidden]: без этого правила кнопка системного диалога
+   показывается и там, где его нет */
+.chip[hidden] {
+  display: none;
+}
+
+.chip.strong,
+.chip.done {
+  border-color: var(--moss-deep);
+  background: var(--moss-deep);
+  color: var(--paper);
+}
+
+.chip.strong:hover,
+.chip.done:hover {
+  border-color: var(--moss);
+  background: var(--moss);
+  color: var(--paper);
+}
+
+.share-label {
+  margin-top: var(--space-2);
+  font-family: var(--font-ui);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--moss);
+}
+
+/* остальные сервисы спрятаны за кнопкой того же вида, что и чипы */
+.share-more > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: max-content;
+  min-height: 40px;
+  padding: 8px 16px;
+  border: 1px dashed var(--moss);
+  border-radius: var(--radius-pill);
+  color: var(--moss-deep);
+  font-family: var(--font-ui);
+  font-size: var(--text-small);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  list-style: none;
+  cursor: pointer;
+}
+
+.share-more > summary::-webkit-details-marker {
+  display: none;
+}
+
+.share-more > summary::after {
+  content: "+";
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--moss);
+}
+
+.share-more[open] > summary::after {
+  content: "\2212";
+}
+
+.share-more > .chips {
+  margin-top: var(--space-2);
+}
+
+.share-panel {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-3) var(--space-5);
+  align-items: center;
+  padding: var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+
+.share-panel[hidden] {
+  display: none;
+}
+
+/* QR-код из квадратных модулей: при уменьшении края не размываются */
+.share-panel img {
+  image-rendering: pixelated;
+}
+
+.share-panel textarea {
+  grid-column: 1 / -1;
+  width: 100%;
+  padding: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper-card);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: var(--text-caption);
+  line-height: 1.5;
+  resize: vertical;
+}
+
 /* --- вопросы --- */
 
 .faq {
@@ -1087,11 +1258,28 @@ footer .fine {
   .tracks {
     grid-template-columns: minmax(0, 1fr);
   }
+
+  .share {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-6);
+    padding: var(--space-5);
+  }
+
+  .share-col + .share-col {
+    border-left: 0;
+    padding-left: 0;
+    border-top: 1px solid var(--line);
+    padding-top: var(--space-6);
+  }
 }
 
 @media (max-width: 620px) {
   :root {
     --text-body: 16px;
+  }
+
+  .share-panel {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .section {
@@ -1135,7 +1323,8 @@ footer .fine {
     scroll-behavior: auto;
   }
 
-  .button {
+  .button,
+  .chip {
     transition: none;
   }
 }
