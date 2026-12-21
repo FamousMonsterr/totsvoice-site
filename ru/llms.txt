@@ -13,7 +13,7 @@
 
 ## Где что стоит
 
-- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): Текст: перевод проекта; Озвучка: озвучено; Демо: есть демо; Сбор: готово
+- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): Текст: перевод проекта; Озвучка: озвучено; Демо: есть демо; Сбор: собрано 0 / цель 10 000 ₽
 - [English](https://famousmonsterr.github.io/totsvoice-site/en/): Текст: официальные тексты игры; Озвучка: ждёт сбора; Демо: демо готовится; Сбор: собрано 0 / цель 10 000 ₽
 - [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): Текст: официальные тексты игры; Озвучка: ждёт сбора; Демо: демо готовится; Сбор: собрано 0 / цель 10 000 ₽
 - [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): Текст: официальные тексты игры; Озвучка: ждёт сбора; Демо: демо готовится; Сбор: собрано 0 / цель 10 000 ₽

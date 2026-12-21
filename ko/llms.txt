@@ -13,7 +13,7 @@ Tales of the Shire에는 더빙된 대사가 하나도 없어요. TotsVoice는 �
 
 ## 지금 어디까지 왔나요
 
-- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): 텍스트: 프로젝트 번역; 더빙: 더빙 완료; 데모: 데모 있음; 모금: 완료
+- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): 텍스트: 프로젝트 번역; 더빙: 더빙 완료; 데모: 데모 있음; 모금: 모금액 0 / 목표 10,000 ₽
 - [English](https://famousmonsterr.github.io/totsvoice-site/en/): 텍스트: 게임 공식 텍스트; 더빙: 후원 대기 중; 데모: 데모 준비 중; 모금: 모금액 0 / 목표 10,000 ₽
 - [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): 텍스트: 게임 공식 텍스트; 더빙: 후원 대기 중; 데모: 데모 준비 중; 모금: 모금액 0 / 목표 10,000 ₽
 - [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): 텍스트: 게임 공식 텍스트; 더빙: 후원 대기 중; 데모: 데모 준비 중; 모금: 모금액 0 / 목표 10,000 ₽

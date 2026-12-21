@@ -626,6 +626,18 @@ p + p {
   border-color: var(--moss);
 }
 
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: auto;
+}
+
+.card-actions .button {
+  margin-top: 0;
+  flex: 1 1 auto;
+}
+
 /* --- таблица языков --- */
 
 .table-wrap {

@@ -13,7 +13,7 @@ Tales of the Shire 完全沒有配音對白。TotsVoice 為每個角色配上聲
 
 ## 目前的進度
 
-- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): 文字: 專案翻譯; 配音: 已配音; 試聽: 已有試聽; 募資: 完成
+- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): 文字: 專案翻譯; 配音: 已配音; 試聽: 已有試聽; 募資: 已募 0 / 目標 10,000 ₽
 - [English](https://famousmonsterr.github.io/totsvoice-site/en/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽
 - [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽
 - [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): 文字: 遊戲官方文字; 配音: 等待募資; 試聽: 試聽製作中; 募資: 已募 0 / 目標 10,000 ₽

@@ -13,7 +13,7 @@ Tales of the Shire hat keinen einzigen Dialog mit Stimme. TotsVoice gibt jeder F
 
 ## Der aktuelle Stand
 
-- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): Text: Übersetzung des Projekts; Stimme: synchronisiert; Demos: Demo verfügbar; Spenden: fertig
+- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): Text: Übersetzung des Projekts; Stimme: synchronisiert; Demos: Demo verfügbar; Spenden: gesammelt 0 / Ziel 10.000 ₽
 - [English](https://famousmonsterr.github.io/totsvoice-site/en/): Text: offizielle Spieltexte; Stimme: wartet auf Finanzierung; Demos: Demo in Arbeit; Spenden: gesammelt 0 / Ziel 10.000 ₽
 - [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): Text: offizielle Spieltexte; Stimme: wartet auf Finanzierung; Demos: Demo in Arbeit; Spenden: gesammelt 0 / Ziel 10.000 ₽
 - [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): Text: offizielle Spieltexte; Stimme: wartet auf Finanzierung; Demos: Demo in Arbeit; Spenden: gesammelt 0 / Ziel 10.000 ₽

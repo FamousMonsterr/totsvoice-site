@@ -13,7 +13,7 @@ Tales of the Shire'da sesli tek bir diyalog bile yok. TotsVoice her karaktere bi
 
 ## İşlerin durumu
 
-- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): Metin: proje çevirisi; Seslendirme: seslendirildi; Demolar: demo var; Bağış: tamamlandı
+- [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): Metin: proje çevirisi; Seslendirme: seslendirildi; Demolar: demo var; Bağış: toplandı 0 / hedef 10.000 ₽
 - [English](https://famousmonsterr.github.io/totsvoice-site/en/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
 - [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
 - [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
