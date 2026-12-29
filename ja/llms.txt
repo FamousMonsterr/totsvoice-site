@@ -15,9 +15,9 @@ Tales of the Shire には声つきの会話がひとつもありません。Tots
 
 - [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): テキスト: プロジェクト翻訳; 音声: 音声化済み; デモ: デモあり; 支援: 集まった額 0 / 目標 10,000 ₽
 - [English](https://famousmonsterr.github.io/totsvoice-site/en/): テキスト: ゲーム公式テキスト; 音声: 支援待ち; デモ: デモあり; 支援: 集まった額 0 / 目標 10,000 ₽
-- [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): テキスト: ゲーム公式テキスト; 音声: 支援待ち; デモ: デモ制作中; 支援: 集まった額 0 / 目標 10,000 ₽
-- [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): テキスト: ゲーム公式テキスト; 音声: 支援待ち; デモ: デモ制作中; 支援: 集まった額 0 / 目標 10,000 ₽
-- [Español](https://famousmonsterr.github.io/totsvoice-site/es/): テキスト: ゲーム公式テキスト; 音声: 支援待ち; デモ: デモ制作中; 支援: 集まった額 0 / 目標 10,000 ₽
+- [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): テキスト: ゲーム公式テキスト; 音声: 支援待ち; デモ: デモあり; 支援: 集まった額 0 / 目標 10,000 ₽
+- [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): テキスト: ゲーム公式テキスト; 音声: 支援待ち; デモ: デモあり; 支援: 集まった額 0 / 目標 10,000 ₽
+- [Español](https://famousmonsterr.github.io/totsvoice-site/es/): テキスト: ゲーム公式テキスト; 音声: 支援待ち; デモ: デモあり; 支援: 集まった額 0 / 目標 10,000 ₽
 - [Español (Latinoamérica)](https://famousmonsterr.github.io/totsvoice-site/es-LA/): テキスト: ゲーム公式テキスト; 音声: 支援待ち; デモ: デモ制作中; 支援: 集まった額 0 / 目標 10,000 ₽
 - [Italiano](https://famousmonsterr.github.io/totsvoice-site/it/): テキスト: ゲーム公式テキスト; 音声: 支援待ち; デモ: デモあり; 支援: 集まった額 0 / 目標 10,000 ₽
 - [Português (Brasil)](https://famousmonsterr.github.io/totsvoice-site/pt-BR/): テキスト: ゲーム公式テキスト; 音声: 支援待ち; デモ: デモ制作中; 支援: 集まった額 0 / 目標 10,000 ₽

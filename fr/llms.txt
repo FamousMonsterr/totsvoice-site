@@ -15,9 +15,9 @@ Tales of the Shire n'a aucun dialogue vocalisé. TotsVoice donne une voix à cha
 
 - [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): Texte: traduction du projet; Voix: doublé; Démos: démo disponible; Collecte: collecté 0 / objectif 10 000 ₽
 - [English](https://famousmonsterr.github.io/totsvoice-site/en/): Texte: texte officiel du jeu; Voix: en attente de financement; Démos: démo disponible; Collecte: collecté 0 / objectif 10 000 ₽
-- [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): Texte: texte officiel du jeu; Voix: en attente de financement; Démos: démo en cours; Collecte: collecté 0 / objectif 10 000 ₽
-- [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): Texte: texte officiel du jeu; Voix: en attente de financement; Démos: démo en cours; Collecte: collecté 0 / objectif 10 000 ₽
-- [Español](https://famousmonsterr.github.io/totsvoice-site/es/): Texte: texte officiel du jeu; Voix: en attente de financement; Démos: démo en cours; Collecte: collecté 0 / objectif 10 000 ₽
+- [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): Texte: texte officiel du jeu; Voix: en attente de financement; Démos: démo disponible; Collecte: collecté 0 / objectif 10 000 ₽
+- [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): Texte: texte officiel du jeu; Voix: en attente de financement; Démos: démo disponible; Collecte: collecté 0 / objectif 10 000 ₽
+- [Español](https://famousmonsterr.github.io/totsvoice-site/es/): Texte: texte officiel du jeu; Voix: en attente de financement; Démos: démo disponible; Collecte: collecté 0 / objectif 10 000 ₽
 - [Español (Latinoamérica)](https://famousmonsterr.github.io/totsvoice-site/es-LA/): Texte: texte officiel du jeu; Voix: en attente de financement; Démos: démo en cours; Collecte: collecté 0 / objectif 10 000 ₽
 - [Italiano](https://famousmonsterr.github.io/totsvoice-site/it/): Texte: texte officiel du jeu; Voix: en attente de financement; Démos: démo disponible; Collecte: collecté 0 / objectif 10 000 ₽
 - [Português (Brasil)](https://famousmonsterr.github.io/totsvoice-site/pt-BR/): Texte: texte officiel du jeu; Voix: en attente de financement; Démos: démo en cours; Collecte: collecté 0 / objectif 10 000 ₽

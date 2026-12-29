@@ -15,9 +15,9 @@ Tales of the Shire non ha nessun dialogo con voce. TotsVoice dà una voce a ogni
 
 - [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): Testo: traduzione del progetto; Voce: doppiato; Demo: demo disponibile; Raccolta: raccolto 0 / obiettivo 10.000 ₽
 - [English](https://famousmonsterr.github.io/totsvoice-site/en/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo disponibile; Raccolta: raccolto 0 / obiettivo 10.000 ₽
-- [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
-- [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
-- [Español](https://famousmonsterr.github.io/totsvoice-site/es/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+- [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo disponibile; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+- [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo disponibile; Raccolta: raccolto 0 / obiettivo 10.000 ₽
+- [Español](https://famousmonsterr.github.io/totsvoice-site/es/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo disponibile; Raccolta: raccolto 0 / obiettivo 10.000 ₽
 - [Español (Latinoamérica)](https://famousmonsterr.github.io/totsvoice-site/es-LA/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
 - [Italiano](https://famousmonsterr.github.io/totsvoice-site/it/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo disponibile; Raccolta: raccolto 0 / obiettivo 10.000 ₽
 - [Português (Brasil)](https://famousmonsterr.github.io/totsvoice-site/pt-BR/): Testo: testi ufficiali del gioco; Voce: in attesa di finanziamento; Demo: demo in preparazione; Raccolta: raccolto 0 / obiettivo 10.000 ₽
