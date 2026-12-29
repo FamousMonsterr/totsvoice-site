@@ -14,12 +14,12 @@ Tales of the Shire hat keinen einzigen Dialog mit Stimme. TotsVoice gibt jeder F
 ## Der aktuelle Stand
 
 - [Русский](https://famousmonsterr.github.io/totsvoice-site/ru/): Text: Übersetzung des Projekts; Stimme: synchronisiert; Demos: Demo verfügbar; Spenden: gesammelt 0 / Ziel 10.000 ₽
-- [English](https://famousmonsterr.github.io/totsvoice-site/en/): Text: offizielle Spieltexte; Stimme: wartet auf Finanzierung; Demos: Demo in Arbeit; Spenden: gesammelt 0 / Ziel 10.000 ₽
+- [English](https://famousmonsterr.github.io/totsvoice-site/en/): Text: offizielle Spieltexte; Stimme: wartet auf Finanzierung; Demos: Demo verfügbar; Spenden: gesammelt 0 / Ziel 10.000 ₽
 - [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): Text: offizielle Spieltexte; Stimme: wartet auf Finanzierung; Demos: Demo in Arbeit; Spenden: gesammelt 0 / Ziel 10.000 ₽
 - [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): Text: offizielle Spieltexte; Stimme: wartet auf Finanzierung; Demos: Demo in Arbeit; Spenden: gesammelt 0 / Ziel 10.000 ₽
 - [Español](https://famousmonsterr.github.io/totsvoice-site/es/): Text: offizielle Spieltexte; Stimme: wartet auf Finanzierung; Demos: Demo in Arbeit; Spenden: gesammelt 0 / Ziel 10.000 ₽
 - [Español (Latinoamérica)](https://famousmonsterr.github.io/totsvoice-site/es-LA/): Text: offizielle Spieltexte; Stimme: wartet auf Finanzierung; Demos: Demo in Arbeit; Spenden: gesammelt 0 / Ziel 10.000 ₽
-- [Italiano](https://famousmonsterr.github.io/totsvoice-site/it/): Text: offizielle Spieltexte; Stimme: wartet auf Finanzierung; Demos: Demo in Arbeit; Spenden: gesammelt 0 / Ziel 10.000 ₽
+- [Italiano](https://famousmonsterr.github.io/totsvoice-site/it/): Text: offizielle Spieltexte; Stimme: wartet auf Finanzierung; Demos: Demo verfügbar; Spenden: gesammelt 0 / Ziel 10.000 ₽
 - [Português (Brasil)](https://famousmonsterr.github.io/totsvoice-site/pt-BR/): Text: offizielle Spieltexte; Stimme: wartet auf Finanzierung; Demos: Demo in Arbeit; Spenden: gesammelt 0 / Ziel 10.000 ₽
 - [Polski](https://famousmonsterr.github.io/totsvoice-site/pl/): Text: offizielle Spieltexte; Stimme: wartet auf Finanzierung; Demos: Demo in Arbeit; Spenden: gesammelt 0 / Ziel 10.000 ₽
 - [Türkçe](https://famousmonsterr.github.io/totsvoice-site/tr/): Text: offizielle Spieltexte; Stimme: wartet auf Finanzierung; Demos: Demo in Arbeit; Spenden: gesammelt 0 / Ziel 10.000 ₽
