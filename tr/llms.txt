@@ -18,13 +18,13 @@ Tales of the Shire'da sesli tek bir diyalog bile yok. TotsVoice her karaktere bi
 - [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo var; Bağış: toplandı 0 / hedef 10.000 ₽
 - [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo var; Bağış: toplandı 0 / hedef 10.000 ₽
 - [Español](https://famousmonsterr.github.io/totsvoice-site/es/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo var; Bağış: toplandı 0 / hedef 10.000 ₽
-- [Español (Latinoamérica)](https://famousmonsterr.github.io/totsvoice-site/es-LA/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+- [Español (Latinoamérica)](https://famousmonsterr.github.io/totsvoice-site/es-LA/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo var; Bağış: toplandı 0 / hedef 10.000 ₽
 - [Italiano](https://famousmonsterr.github.io/totsvoice-site/it/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo var; Bağış: toplandı 0 / hedef 10.000 ₽
-- [Português (Brasil)](https://famousmonsterr.github.io/totsvoice-site/pt-BR/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+- [Português (Brasil)](https://famousmonsterr.github.io/totsvoice-site/pt-BR/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo var; Bağış: toplandı 0 / hedef 10.000 ₽
 - [Polski](https://famousmonsterr.github.io/totsvoice-site/pl/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
 - [Türkçe](https://famousmonsterr.github.io/totsvoice-site/tr/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
 - [日本語](https://famousmonsterr.github.io/totsvoice-site/ja/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
-- [한국어](https://famousmonsterr.github.io/totsvoice-site/ko/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
+- [한국어](https://famousmonsterr.github.io/totsvoice-site/ko/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo var; Bağış: toplandı 0 / hedef 10.000 ₽
 - [简体中文](https://famousmonsterr.github.io/totsvoice-site/zh-CN/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
 - [繁體中文](https://famousmonsterr.github.io/totsvoice-site/zh-TW/): Metin: oyunun resmi metni; Seslendirme: bağış bekliyor; Demolar: demo hazırlanıyor; Bağış: toplandı 0 / hedef 10.000 ₽
 

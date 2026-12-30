@@ -18,13 +18,13 @@ Tales of the Shire 完全没有配音对白。TotsVoice 为每个角色配上声
 - [Deutsch](https://famousmonsterr.github.io/totsvoice-site/de/): 文本: 游戏官方文本; 配音: 等待众筹; 试听: 已有试听; 众筹: 已筹 0 / 目标 10,000 ₽
 - [Français](https://famousmonsterr.github.io/totsvoice-site/fr/): 文本: 游戏官方文本; 配音: 等待众筹; 试听: 已有试听; 众筹: 已筹 0 / 目标 10,000 ₽
 - [Español](https://famousmonsterr.github.io/totsvoice-site/es/): 文本: 游戏官方文本; 配音: 等待众筹; 试听: 已有试听; 众筹: 已筹 0 / 目标 10,000 ₽
-- [Español (Latinoamérica)](https://famousmonsterr.github.io/totsvoice-site/es-LA/): 文本: 游戏官方文本; 配音: 等待众筹; 试听: 试听制作中; 众筹: 已筹 0 / 目标 10,000 ₽
+- [Español (Latinoamérica)](https://famousmonsterr.github.io/totsvoice-site/es-LA/): 文本: 游戏官方文本; 配音: 等待众筹; 试听: 已有试听; 众筹: 已筹 0 / 目标 10,000 ₽
 - [Italiano](https://famousmonsterr.github.io/totsvoice-site/it/): 文本: 游戏官方文本; 配音: 等待众筹; 试听: 已有试听; 众筹: 已筹 0 / 目标 10,000 ₽
-- [Português (Brasil)](https://famousmonsterr.github.io/totsvoice-site/pt-BR/): 文本: 游戏官方文本; 配音: 等待众筹; 试听: 试听制作中; 众筹: 已筹 0 / 目标 10,000 ₽
+- [Português (Brasil)](https://famousmonsterr.github.io/totsvoice-site/pt-BR/): 文本: 游戏官方文本; 配音: 等待众筹; 试听: 已有试听; 众筹: 已筹 0 / 目标 10,000 ₽
 - [Polski](https://famousmonsterr.github.io/totsvoice-site/pl/): 文本: 游戏官方文本; 配音: 等待众筹; 试听: 试听制作中; 众筹: 已筹 0 / 目标 10,000 ₽
 - [Türkçe](https://famousmonsterr.github.io/totsvoice-site/tr/): 文本: 游戏官方文本; 配音: 等待众筹; 试听: 试听制作中; 众筹: 已筹 0 / 目标 10,000 ₽
 - [日本語](https://famousmonsterr.github.io/totsvoice-site/ja/): 文本: 游戏官方文本; 配音: 等待众筹; 试听: 试听制作中; 众筹: 已筹 0 / 目标 10,000 ₽
-- [한국어](https://famousmonsterr.github.io/totsvoice-site/ko/): 文本: 游戏官方文本; 配音: 等待众筹; 试听: 试听制作中; 众筹: 已筹 0 / 目标 10,000 ₽
+- [한국어](https://famousmonsterr.github.io/totsvoice-site/ko/): 文本: 游戏官方文本; 配音: 等待众筹; 试听: 已有试听; 众筹: 已筹 0 / 目标 10,000 ₽
 - [简体中文](https://famousmonsterr.github.io/totsvoice-site/zh-CN/): 文本: 游戏官方文本; 配音: 等待众筹; 试听: 试听制作中; 众筹: 已筹 0 / 目标 10,000 ₽
 - [繁體中文](https://famousmonsterr.github.io/totsvoice-site/zh-TW/): 文本: 游戏官方文本; 配音: 等待众筹; 试听: 试听制作中; 众筹: 已筹 0 / 目标 10,000 ₽
 
