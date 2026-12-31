@@ -21,12 +21,12 @@ Tales of the Shire has no voiced dialogue at all. TotsVoice gives every characte
 - [Español (Latinoamérica)](https://famousmonsterr.github.io/totsvoice-site/es-LA/): Text: official game text; Voice: waiting for funding; Demos: demo available; Fund: raised 0 / goal 10,000 ₽
 - [Italiano](https://famousmonsterr.github.io/totsvoice-site/it/): Text: official game text; Voice: waiting for funding; Demos: demo available; Fund: raised 0 / goal 10,000 ₽
 - [Português (Brasil)](https://famousmonsterr.github.io/totsvoice-site/pt-BR/): Text: official game text; Voice: waiting for funding; Demos: demo available; Fund: raised 0 / goal 10,000 ₽
-- [Polski](https://famousmonsterr.github.io/totsvoice-site/pl/): Text: official game text; Voice: waiting for funding; Demos: demo in progress; Fund: raised 0 / goal 10,000 ₽
-- [Türkçe](https://famousmonsterr.github.io/totsvoice-site/tr/): Text: official game text; Voice: waiting for funding; Demos: demo in progress; Fund: raised 0 / goal 10,000 ₽
-- [日本語](https://famousmonsterr.github.io/totsvoice-site/ja/): Text: official game text; Voice: waiting for funding; Demos: demo in progress; Fund: raised 0 / goal 10,000 ₽
+- [Polski](https://famousmonsterr.github.io/totsvoice-site/pl/): Text: official game text; Voice: waiting for funding; Demos: demo available; Fund: raised 0 / goal 10,000 ₽
+- [Türkçe](https://famousmonsterr.github.io/totsvoice-site/tr/): Text: official game text; Voice: waiting for funding; Demos: demo available; Fund: raised 0 / goal 10,000 ₽
+- [日本語](https://famousmonsterr.github.io/totsvoice-site/ja/): Text: official game text; Voice: waiting for funding; Demos: demo available; Fund: raised 0 / goal 10,000 ₽
 - [한국어](https://famousmonsterr.github.io/totsvoice-site/ko/): Text: official game text; Voice: waiting for funding; Demos: demo available; Fund: raised 0 / goal 10,000 ₽
-- [简体中文](https://famousmonsterr.github.io/totsvoice-site/zh-CN/): Text: official game text; Voice: waiting for funding; Demos: demo in progress; Fund: raised 0 / goal 10,000 ₽
-- [繁體中文](https://famousmonsterr.github.io/totsvoice-site/zh-TW/): Text: official game text; Voice: waiting for funding; Demos: demo in progress; Fund: raised 0 / goal 10,000 ₽
+- [简体中文](https://famousmonsterr.github.io/totsvoice-site/zh-CN/): Text: official game text; Voice: waiting for funding; Demos: demo available; Fund: raised 0 / goal 10,000 ₽
+- [繁體中文](https://famousmonsterr.github.io/totsvoice-site/zh-TW/): Text: official game text; Voice: waiting for funding; Demos: demo available; Fund: raised 0 / goal 10,000 ₽
 
 ## A voice-over for one language costs 10,000 roubles
 
