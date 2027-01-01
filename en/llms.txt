@@ -7,7 +7,7 @@ Tales of the Shire has no voiced dialogue at all. TotsVoice gives every characte
 - 0 voiced lines in the game
 - 11,261 lines in every language
 - 25 voices: the hero in two variants, 17 villagers and passers-by
-- The first release is in preparation. It will be free.
+- TotsVoice 0.9.0 (Russian voice-over) is out. Free installer on GitHub and Boosty.
 - All voices in the recordings are created by neural networks.
 - TotsVoice is an unofficial fan mod, not connected with the makers or the publisher of the game. Tales of the Shire and related names belong to their respective owners. The mod contains no files of the game. All voices are created by neural networks from written descriptions of the characters.
 
